@@ -11,3 +11,7 @@
 - git pull
 - git push
 ## 远程仓库更新测试
+
+## 本地仓库更新测试
+
+这段内容通过 Rocky Linux 虚拟机修改。
