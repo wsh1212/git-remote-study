@@ -1,4 +1,4 @@
-# Git Remote Study
+# Git Remote Study - Developer A
 
 这是一个 Git 远程仓库学习实验项目。
 
