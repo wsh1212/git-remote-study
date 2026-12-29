@@ -1,4 +1,4 @@
-# Git Remote Study - Developer B
+# Git Remote Study - Developer A & Developer B
 
 这是一个 Git 远程仓库学习实验项目。
 
